@@ -1,3 +1,11 @@
+# Inhaltsverzeichnis
+1. [Administrative Daten](#administrativeDaten)
+2. [Verantwortlichkeiten (Kontaktdaten)](#verantwortlichkeiten)
+3. [Datenmanagement](#datenmanagement)
+
+***
+
+<a name="administrativeDaten"></a>
 # 1. Administrative Daten
 
 |  | Beschreibung | 
@@ -16,6 +24,7 @@
 | Geplante Kosten (falls Kosten nicht durch Dritte getragen werden, z.B. für Datenmanagement (FAIRe Daten), Archivierung) |  |
 | Datum der Erstellung/Änderung DMP, Version |  |
 
+<a name="verantwortlichkeiten"></a>
 # 2. Verantwortlichkeiten (Kontaktdaten)
 | Rolle | Name/Kontaktdaten | Kommentar |
 | --- | --- | --- |
@@ -24,6 +33,7 @@
 | Datenmanager |  |  |
 | Externe Partner |  |  |
 
+<a name="datenmanagement"></a>
 # 3. Datenmanagement
 ## 3.1 Datenerhebung (Daten generieren und bearbeiten)
 ### A. Beschreibung der zu erhebenden Forschungsdaten
