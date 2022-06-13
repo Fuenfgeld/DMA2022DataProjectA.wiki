@@ -10,12 +10,12 @@
 
 |  | Beschreibung | 
 | --- | --- |
-| Projekt ID |  |
-| Projektname |  |
-| Projekttitel |  |
+| Projekt ID | - |
+| Projektname | - |
+| Projekttitel | - |
 | Projektbeschreibung mit Datensatzbeschreibung |  |
 | Projektlaufzeit (Beginn/Ende) | 02-06-2022 - 07-07-2022 |
-| Forschungsförderer und –programm bzw. Eigenfinanzierung | Forschung erfolt durch Eigenfinanzierung |
+| Forschungsförderer und –programm bzw. Eigenfinanzierung | Forschung erfolgt durch Eigenfinanzierung |
 | Projektleiter ICON | Dr. Maximilian Fünfgeld |
 | Studienleiter (Principal Investigator), falls bekannt ORCID | Dr. Maximilian Fünfgeld, 0000-0002-6720-9795 |
 | Zuständige Ethikkommission,Votum | Ethikkommission der Hochschule Mannheim, Votum vom 3.1.22 Nr: 123456 |
