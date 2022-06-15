@@ -109,20 +109,14 @@ Voraussetzung:
       * Bezahlte Gesundheitskosten
  
 
-Die Forschungsdaten werden erfasst über …
-
-Oder: Eine Sekundäranalyse erfolgt auf existierenden Datenbeständen …
+* Die Forschungsdaten werden von Synthea generiert
 
 
 ### B. Verarbeitungsschritte der Rohdaten und Datenanalyse
 Transkription, Bereinigung, Anonymisierung
 
-Die statistische Analyse erfolgt mit …
+Die statistische Analyse erfolgt mit Python und SQL. 
 
-
-
-### C. Maßnahmen zur Qualitätssicherung
-Die Qualität der Daten wird überprüft auf … mittels …
 
 
 ## 3.2 Datenspeicherung und Datenzugriff
