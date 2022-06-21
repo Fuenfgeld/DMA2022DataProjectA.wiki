@@ -1,3 +1,4 @@
+Dies ist das Wiki der DMA2022DataProjectA Gruppe
 ----
 ## Organisatorisches 
 Wöchentliche Termine Mittwochs 16 Uhr über unseren Discordserver.
