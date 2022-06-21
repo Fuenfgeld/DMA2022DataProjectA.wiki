@@ -11,7 +11,7 @@
 |  | Beschreibung | 
 | --- | --- |
 | Projekt ID | - |
-| Projektname | - |
+| Projektname | COVDAF |
 | Projekttitel | - |
 | Projektbeschreibung mit Datensatzbeschreibung |  |
 | Projektlaufzeit (Beginn/Ende) | 02-06-2022 - 07-07-2022 |
