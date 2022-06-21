@@ -16,7 +16,7 @@
 | Projektbeschreibung mit Datensatzbeschreibung |  |
 | Projektlaufzeit (Beginn/Ende) | 02-06-2022 - 07-07-2022 |
 | Forschungsförderer und –programm bzw. Eigenfinanzierung | Forschung erfolgt durch Eigenfinanzierung |
-| Projektleiter ICON | Dr. Maximilian Fünfgeld |
+| Projektleiter COVDAF | Nina Dreher, Cedric Jung, Mike Sickmüller |
 | Studienleiter (Principal Investigator), falls bekannt ORCID | Dr. Maximilian Fünfgeld, 0000-0002-6720-9795 |
 | Zuständige Ethikkommission,Votum | Ethikkommission der Hochschule Mannheim, Votum vom 3.1.22 Nr: 123456 |
 | Relevante Policies (falls vorhanden) | - |
@@ -43,10 +43,10 @@ Voraussetzung:
 * Einverständniserklärungen: Werden nicht benötigt, da es sich um künstliche Daten handelt
 
 * Folgende Variablen werden erhoben: 
-   * Careplans ????
+   * Careplans
       * ID
       * Behandlungsdatum (start und stop)
-      * Encounter ?????
+      * Encounter 
       * Code
       * Beschreibung
       * Grund für die Behandlung (als Code)
@@ -128,15 +128,7 @@ Dateien sind eindeutig identifiziebar und versioniert gemäß der Namenskonventi
 Die Daten werden mit den Formaten xy,generiert, xy aufbewahrt und xy verfügbar gemacht.
 
 
-### B.	Datenerhaltung (inkl. Speicherung und Backup)
-Speicherung und Backup werden während der Projektlaufzeit durch den Studienleiter/Projektleiter in Kooperation mit dem HLZ sichergestellt.
-Das Backup erfolgt 1mal wöchentlich.
 
-
-
-### C.	Zugriffssicherheit
-Technische und organisatorische Schutzmaßnahmen der Daten (Verschlüsselung, Passwortschutz, Firewall, …), auch während des Transfers
-Beschreibung des Rechtemanagements (Beratung IT?)
 
 
 ## 3.3 Datendokumentation und Metadaten erstellen
