@@ -8,7 +8,7 @@ Der Datenmanagementplan ist [hier](https://github.com/Fuenfgeld/DMA2022DataProje
 
 ----
 ## Planung
-Für die Planung für das Projekt bzw. für die einzelnen Sprints nutzen wir das Kanbanboard, welches [hier](https://github.com/Fuenfgeld/DMA2022DataProjectA/projects/1) zu finden ist. 
+Für die Planung für das Projekt bzw. für die einzelnen Sprints nutzen wir das Kanbanboard, welches [hier](https://github.com/Fuenfgeld/DMA2022DataProjectA/projects/1) zu finden ist. Das ToDo setzt sich aus dem Backlog und der Input Queue zusammen.
 
 ----
 ## Forschungsfrage
