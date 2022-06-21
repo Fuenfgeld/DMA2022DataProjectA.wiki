@@ -5,7 +5,7 @@ Wöchentliche Termine Mittwochs 16 Uhr über unseren Discordserver.
 
 ----
 ## Datenmanagementplan
-Der Datenmanagementplan ist [hier](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Datenmanagementplan) zu finden.
+Der Datenmanagementplan ist [hier](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Datenmanagementplan) zu finden. Die genaue Beschreibung der zu erhebenden Forschungsdaten ist unter [diesem](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Beschreibung-der-zu-erhebenden-Forschungsdaten) Link erreichbar.
 
 ----
 ## Planung
