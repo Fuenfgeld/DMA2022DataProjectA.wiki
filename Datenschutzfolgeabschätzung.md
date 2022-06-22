@@ -19,5 +19,5 @@ Die Daten können zur Manipulation von Personen genutzt werden, die zufällig de
 ## Grad des Risikos
 
 ## Schutzmaßnahmen
-Die IT-Infrastruktur wird von Sicherheitsexperten analysiert. Es dürfen keine persönlichen Rechner genutzt werden. 
+Die IT-Infrastruktur wird von Sicherheitsexperten analysiert. Es dürfen keine persönlichen Rechner genutzt werden. Daten werden nur über verschlüsselte, geschlossene Netzewerke übertragen.
  
