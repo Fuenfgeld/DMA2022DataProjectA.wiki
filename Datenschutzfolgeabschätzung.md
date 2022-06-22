@@ -6,14 +6,15 @@ Ziel des Projektes ist es herauszufinden, ob ein korrelierter Zusammenhang zwisc
 Wir erfassen diverse Personenbezogene Daten wie: 
 Name, Geburtstag, Todestag, Ausweisnummer, Geburtsort, vollständige Adresse, austehende und bezahlte Kosten, Behandlungspläne, Symptome, Impfstatus, Arzneimitteleinnahme und Labor sowie Vitalwerte.
 
-Zugriff hat jede am Projekt beteiligte Person.
+Zugriff hat jede Person mit Zugriff auf diese Git Repository. Die Git Repository ist auf "privat" eingestellt, sodass nur eingeladene Personen die Daten einsehen können.
 
 ## Risiken
 ### Datenverlust:
 Die Daten könnten durch Angriffe oder Ausnutzen von Schwachstelle in die Hände von Dritten gelangen.
-
+Datenverlust beispielweiße durch Beschädigung kann das Forschungsprojekt gefährden. 
 ### Datenmissbrauch:
 Die Daten können für illegale Aktivitäten genutzt werden, wie beispielweiße Identitätsdiebstahl.
+Die Daten können zur Manipulation von Personen genutzt werden, die zufällig den selben Namen wie Personen aus den synthetischen Daten haben.
 
 ## Grad des Risikos
 
