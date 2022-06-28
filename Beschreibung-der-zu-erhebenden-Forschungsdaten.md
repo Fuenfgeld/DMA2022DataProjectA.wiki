@@ -90,7 +90,7 @@ Patients | Id | Primärschlüssel. Eindeutiger Identifikator des Patienten. | UU
 </html>
 
 
-[Englische Version](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/Dokumentation/Collected%20Data%20Overview%20_%20EnglishVersion.xlsx)
+[Englische Version](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/Dokumentation/Collected%20Data%20Overview.csv)
 
 Die Forschungsdaten werden von Synthea generiert
 
