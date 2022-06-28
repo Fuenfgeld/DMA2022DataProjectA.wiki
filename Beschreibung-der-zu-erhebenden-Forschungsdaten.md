@@ -4,6 +4,7 @@ Einverständniserklärungen: Werden nicht benötigt, da es sich um künstliche D
 
 ### B. Folgende Daten werden erhoben:
 
+
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -13,80 +14,81 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <meta name=ProgId content=Excel.Sheet>
 <meta name=Generator content="Microsoft Excel 15">
 </head>
-<body >
+<body>
 
-Table   Name | Column Name | Description | Data Type | Referenz
+Tabellenname | Spaltenname | Inhalt | Format | Referenz
 -- | -- | -- | -- | --
-Careplans | Id | Primary Key. Unique Identifier of the care plan. | UUID |  
-  | Start | The date the care plan was initiated. | Date (YYYY-MM-DD) |  
-  | Stop | The date the care plan ended, if applicable. | Date (YYYY-MM-DD) |  
-  | Patient | Foreign key to the Patient. | UUID |  
-  | Encounter | Foreign key to the Encounter when the care plan was initiated. | UUID |  
-  | Code | Code from SNOMED-CT | String | https://bioportal.bioontology.org/ontologies/SNOMEDCT/
-  | Description | Description of the care plan. | String |  
-  | ReasonCode | Diagnosis code from SNOMED-CT that this care plan addresses. | String | https://bioportal.bioontology.org/ontologies/SNOMEDCT/
-  | ReasonDescription | Description of the reason code. | String |  
-Conditions | Start | The date the condition was diagnosed. | Date (YYYY-MM-DD) |  
-  | Stop | The date the condition resolved, if applicable. | Date (YYYY-MM-DD) |  
-  | Patient | Foreign key to the Patient. | UUID |  
-  | Encounter | Foreign key to the Encounter when the condition was diagnosed. | UUID |  
-  | Code | Diagnosis code from SNOMED-CT | String | https://bioportal.bioontology.org/ontologies/SNOMEDCT/
-  | Description | Description of the condition. | String |  
-Immunizations | Date | The date the immunization was administered. | yyyy-MM-dd'T'HH:mm'Z' | ISO 8601 UTC Date
-  | Patient | Foreign key to the Patient. | UUID |  
-  | Encounter | Foreign key to the Encounter where the immunization was administered. | UUID |  
-  | Code | Immunization code from CVX. | String | https://www2a.cdc.gov/vaccines/iis/iisstandards/vaccines.asp?rpt=cvx
-  | Description | Description of the immunization. | String |  
-  | Cost | The line item cost of the immunization. | Numeric |  
-Medications | Start | The date and time the medication was prescribed. | yyyy-MM-dd'T'HH:mm'Z' | ISO 8601 UTC Date
-  | Stop | The date and time the prescription ended, if applicable. | yyyy-MM-dd'T'HH:mm'Z' | ISO 8601 UTC Date
-  | Patient | Foreign key to the Patient. | UUID |  
-  | Payer | Foreign key to the Payer. | UUID |  
-  | Encounter | Foreign key to the Encounter where the medication was prescribed. | UUID |  
-  | Code | Medication code from RxNorm. | String | https://mor.nlm.nih.gov/RxNav/
-  | Description | Description of the medication. | String |  
-  | Base_Cost | The line item cost of the medication. | Numeric |  
-  | Payer_Coverage | The amount covered or reimbursed by the Payer. | Numeric |  
-  | Dispenses | The number of times the prescription was filled. | Numeric |  
-  | TotalCost | The total cost of the prescription, including all dispenses. | Numeric |  
-  | ReasonCode | Diagnosis code from SNOMED-CT specifying why this medication was   prescribed. | String | https://bioportal.bioontology.org/ontologies/SNOMEDCT/
-  | ReasonDescription | Description of the reason code. | String |  
-Observations | Date | The date and time the observation was performed. | yyyy-MM-dd'T'HH:mm'Z' | ISO 8601 UTC Date
-  | Patient | Foreign key to the Patient. | UUID |  
-  | Encounter | Foreign key to the Encounter where the observation was performed. | UUID |  
-  | Code | Observation or Lab code from LOINC | String | https://loinc.org/
-  | Description | Description of the observation or lab. | String |  
-  | Value | The recorded value of the observation. | String |  
-  | Units | The units of measure for the value. | String |  
-  | Type | The datatype of Value: text or numeric | String |  
-Patients | Id | Primary Key. Unique Identifier of the patient. | UUID |  
-  | BirthDate | The date the patient was born. | Date (YYYY-MM-DD) |  
-  | DeathDate | The date the patient died. | Date (YYYY-MM-DD) |  
-  | SSN | Patient Social Security identifier. | String |  
-  | Drivers | Patient Drivers License identifier. | String |  
-  | Passport | Patient Passport identifier. | String |  
-  | Prefix | Name prefix, such as Mr., Mrs., Dr., etc. | String |  
-  | First | First name of the patient. | String |  
-  | Last | Last or surname of the patient. | String |  
-  | Suffix | Name suffix, such as PhD, MD, JD, etc. | String |  
-  | Maiden | Maiden name of the patient. | String |  
-  | Marital | Marital Status. M is   married, S is single.   Currently no support for divorce (D) or widowing (W) | String |  
-  | Race | Description of the patient's primary race. | String |  
-  | Ethnicity | Description of the patient's primary ethnicity. | String |  
-  | Gender | Gender. M is male, F is female. | String |  
-  | BirthPlace | Name of the town where the patient was born. | String |  
-  | Address | Patient's street address without commas or newlines. | String |  
-  | City | Patient's address city. | String |  
-  | State | Patient's address state. | String |  
-  | County | Patient's address county. | String |  
-  | Zip | Patient's zip code. | String |  
-  | Lat | Latitude of Patient's address. | Numeric |  
-  | Lon | Longitude of Patient's address. | Numeric |  
-  | Healthcare_Expenses | The total lifetime cost of healthcare to the patient (i.e. what the   patient paid). | Numeric |  
-  | Healthcare_Coverage | The total lifetime cost of healthcare services that were covered by   Payers (i.e. what the insurance company paid). | Numeric |  
+Careplans | Id | Primärer Schlüssel. Eindeutiger Identifikator des Pflegeplans. | UUID |  
+  | Start | Das Datum, an dem der Pflegeplan initiiert wurde. | Datum (JJJJ-MM-TT) |  
+  | Stop | Gegebenenfalls das Datum, an dem der Betreuungsplan endet. | Datum (JJJJ-MM-TT) |  
+  | Patient | Fremdschlüssel zum Patienten. | UUID |  
+  | Encounter | Fremdschlüssel zum Encounter, bei dem der Pflegeplan initiiert wurde. | UUID |  
+  | Code | Code aus SNOMED-CT | String | https://bioportal.bioontology.org/ontologies/SNOMEDCT/
+  | Description | Beschreibung des Pflegeplans. | String |  
+  | ReasonCode | Diagnoseschlüssel aus SNOMED-CT, auf den sich dieser Versorgungsplan   bezieht. | String | https://bioportal.bioontology.org/ontologies/SNOMEDCT/
+  | ReasonDescription | Beschreibung des Grundcodes (ReasonCode). | String |  
+Conditions | Start | Das Datum, an dem die Krankheit diagnostiziert wurde. | Datum (JJJJ-MM-TT) |  
+  | Stop | Gegebenenfalls das Datum, an dem der Zustand behoben wurde. | Datum (JJJJ-MM-TT) |  
+  | Patient | Fremdschlüssel zum Patienten. | UUID |  
+  | Encounter | Fremdschlüssel zum Encounter, bei dem die Krankheit diagnostiziert wurde. | UUID |  
+  | Code | Diagnose code aus SNOMED-CT | String | https://bioportal.bioontology.org/ontologies/SNOMEDCT/
+  | Description | Beschreibung der Erkrankung. | String |  
+Immunizations | Date | Das Datum, an dem die Impfung verabreicht wurde. | yyyy-MM-dd'T'HH:mm'Z' | Notation nach ISO 8601 - UTC Date
+  | Patient | Fremdschlüssel zum Patienten. | UUID |  
+  | Encounter | Fremdschlüssel zum Encounter, in dem die Impfung verabreicht wurde. | UUID |  
+  | Code | Immunisierungscode von CVX. | String | https://www2a.cdc.gov/vaccines/iis/iisstandards/vaccines.asp?rpt=cvx
+  | Description | Beschreibung der Schutzimpfung. | String |  
+  | Cost | Die Einzelpostenkosten der Impfung. | Numerisch |  
+Medications | Start | Datum und Uhrzeit der Verschreibung des Medikaments. | yyyy-MM-dd'T'HH:mm'Z' | Notation nach ISO 8601 - UTC Date
+  | Stop | Datum und Uhrzeit der Beendigung der Verschreibung, falls zutreffend. | yyyy-MM-dd'T'HH:mm'Z' | Notation nach ISO 8601 - UTC Date
+  | Patient | Fremdschlüssel zum Patienten. | UUID |  
+  | Payer | Fremdschlüssel zum Zahler. | UUID |  
+  | Encounter | Fremdschlüssel zum Encounter, bei dem das Medikament verschrieben wurde. | UUID |  
+  | Code | Medikamentencode von RxNorm. | String | https://mor.nlm.nih.gov/RxNav/
+  | Description | Beschreibung des Medikaments. | String |  
+  | Base_Cost | Die Einzelpostenkosten des Medikaments. | Numerisch |  
+  | Payer_Coverage | Der vom Zahler übernommene oder erstattete Betrag. | Numerisch |  
+  | Dispenses | Die Anzahl der Einlösungen des Rezepts. | Numerisch |  
+  | TotalCost | Die Gesamtkosten des Rezepts, einschließlich aller Ausgaben. | Numerisch |  
+  | ReasonCode | Diagnoseschlüssel aus SNOMED-CT, der angibt, warum dieses Medikament   verschrieben wurde. | String | https://bioportal.bioontology.org/ontologies/SNOMEDCT/
+  | ReasonDescription | Beschreibung des Grundcodes (ReasonCode). | String |  
+Observations | Date | Datum und Uhrzeit, zu der die Beobachtung durchgeführt wurde. | yyyy-MM-dd'T'HH:mm'Z' | Notation nach ISO 8601 - UTC Date
+  | Patient | Fremdschlüssel zum Patienten. | UUID |  
+  | Encounter | Fremdschlüssel für die Begegnung, in der die Beobachtung durchgeführt   wurde. | UUID |  
+  | Code | Beobachtung oder Laborcode aus LOINC | String | https://loinc.org/
+  | Description | Beschreibung der Beobachtung oder des Labors. | String |  
+  | Value | Der aufgezeichnete Wert der Beobachtung. | String |  
+  | Units | Die Maßeinheiten für den Wert. | String |  
+  | Type | Der Datentyp von Value: Text oder numerisch | String |  
+Patients | Id | Primärschlüssel. Eindeutiger Identifikator des Patienten. | UUID |  
+  | BirthDate | Das Geburtsdatum des Patienten. | Datum (JJJJ-MM-TT) |  
+  | DeathDate | Das Datum, an dem der Patient gestorben ist. | Datum (JJJJ-MM-TT) |  
+  | SSN | Sozialversicherungsnummer des Patienten. | String |  
+  | Drivers | Kennung des Führerscheins des Patienten. | String |  
+  | Passport | Kennung des Patientenpasses. | String |  
+  | Prefix | Namenspräfix, wie Herr, Frau, Dr., etc. | String |  
+  | First | Vorname des Patienten. | String |  
+  | Last | Nachname des Patienten. | String |  
+  | Suffix | Namenszusatz, z. B. PhD, MD, JD, usw. | String |  
+  | Maiden | Mädchenname der Patientin. | String |  
+  | Marital | Familienstand. M ist verheiratet, S ist ledig. Derzeit keine   Unterstützung für Scheidung (D) oder Verwitwung (W) | String |  
+  | Race | Beschreibung der primären Rasse des Patienten. | String |  
+  | Ethnicity | Beschreibung der primären ethnischen Zugehörigkeit des Patienten. | String |  
+  | Gender | Geschlecht. M ist männlich, F ist weiblich. | String |  
+  | BirthPlace | Name der Stadt, in der der Patient geboren wurde. | String |  
+  | Address | Adresse des Patienten ohne Kommas oder Zeilenumbrüche. | String |  
+  | City | Adresse des Patienten - Stadt. | String |  
+  | State | Adresse des Patienten - Bundesland. | String |  
+  | County | Adresse des Patienten - Landkreis | String |  
+  | Zip | Die Postleitzahl des Patienten. | String |  
+  | Lat | Breitengrad der Adresse des Patienten. | Numerisch |  
+  | Lon | Längengrad der Adresse des Patienten. | Numerisch |  
+  | Healthcare_Expenses | Die gesamten Lebenszeitkosten der Gesundheitsfürsorge für den Patienten   (d. h. was der Patient bezahlt hat). | Numerisch |  
+  | Healthcare_Coverage | Die gesamten Lebenszeitkosten für Gesundheitsleistungen, die von den   Kostenträgern übernommen wurden (d. h. was die Versicherung bezahlt hat). | Numerisch |  
 
 </body>
 </html>
+
 
 [Englische Version](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/Dokumentation/Collected%20Data%20Overview%20_%20EnglishVersion.xlsx)
 
