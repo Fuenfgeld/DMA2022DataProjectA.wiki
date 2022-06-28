@@ -88,6 +88,8 @@ Patients | Id | Primary Key. Unique Identifier of the patient. | UUID |  
 </body>
 </html>
 
+[Englische Version](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/Dokumentation/Collected%20Data%20Overview%20_%20EnglishVersion.xlsx)
+
 Die Forschungsdaten werden von Synthea generiert
 
 
