@@ -54,7 +54,7 @@ Die Daten werden mit den Formaten xy,generiert, xy aufbewahrt und xy verfügbar 
 
 
 ## 3.3 Datendokumentation und Metadaten erstellen
-Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse wird angefertigt und gespeichert in… in Zusammenarbeit mit …
+Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze findet sich [hier](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Beschreibung-der-zu-erhebenden-Forschungsdaten).
 
 Eine zusätzliche Dokumentation der Forschungsdaten erfolgt über Schlagwörter nach fachspezifischen Thesauri xy
 
