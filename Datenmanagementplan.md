@@ -12,7 +12,7 @@
 | --- | --- |
 | Projekt ID | - |
 | Projektname | COVDAF |
-| Projekttitel | - |
+| Projekttitel | Untersuchung über den Zusammenhang von Covid Erkrankungen und Immunisierungen sowie weiteren Faktoren |
 | Projektbeschreibung mit Datensatzbeschreibung |  |
 | Projektlaufzeit (Beginn/Ende) | 02-06-2022 - 07-07-2022 |
 | Forschungsförderer und –programm bzw. Eigenfinanzierung | Forschung erfolgt durch Eigenfinanzierung |
