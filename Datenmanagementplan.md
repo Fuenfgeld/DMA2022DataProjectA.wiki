@@ -36,7 +36,7 @@
 <a name="datenmanagement"></a>
 # 3. Datenmanagement
 ## 3.1 Datenerhebung (Daten generieren und bearbeiten)
-
+Die Daten wurden im Rahmen einer Cohortenstudie über alle Krankenhäuser im Bundesstaat Massachusetts angelegt. Im Rahmen einer retrospektiven Studie soll ermittelt werden, ob Influenza geimpfte Personen einen besseren Covid-19 Krankheitsverlauf erfahren haben. Zusätzlich soll ermittelt werden, ob und welche weiteren Risikofaktoren (weitere Krankheiten, Alter, Ethnie, Geschlecht, ...) eine Auswirkungen auf den Krankheitsverlauf mit Covid-19 haben. 
 
 
 
