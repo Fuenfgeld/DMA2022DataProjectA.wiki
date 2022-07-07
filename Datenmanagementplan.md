@@ -85,3 +85,7 @@ Die zu erwartende Gesamtgröße beträgt maximal xx GB.
 
 Zusätzlich werden alle Daten intern abgelegt unter ….
 
+### 3.5 Datenschutzfolgeabschätzung
+
+Die Datenschutzfolgeabschätzung ist [hier](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Datenschutzfolgeabsch%C3%A4tzung) zu finden.
+
