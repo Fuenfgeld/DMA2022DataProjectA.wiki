@@ -24,6 +24,8 @@ Die IT-Infrastruktur wird von Sicherheitsexperten analysiert. Es dürfen keine p
 Die Risikoanalysematrix ist [hier](https://docs.google.com/document/d/1TL1GiVcZV7SYScxTeugSWvVrc8sAGD7_7kxQAT9xIfg/edit?usp=sharing) zu finden.
 
 ## Risikoanalysematrix 
+
+#### Risikogefährdungsmatrix
 |<!-- -->|<!-- -->|<!-- -->|<!-- -->|<!-- -->|<!-- -->|
 |--------------|---------------|----------------------|--------------|----------------|--------|
 | Katastrophal | 🟢             | 🔴4                   | 🔴2           | 🔴              | 🔴3     |
@@ -31,3 +33,49 @@ Die Risikoanalysematrix ist [hier](https://docs.google.com/document/d/1TL1GiVcZV
 | geringfügig  | 🟢             | 🟢1                   | 🟡1           | 🟡              | 🔴      |
 | unwesentlich | 🟢             | 🟢                    | 🟢            | 🟢              | 🟡      |
 |              | unvorstellbar | entfernt vorstellbar | gelegentlich | wahrscheinlich | häufig |
+
+#### Gefährdungen
+|<!-- -->|<!-- -->|
+|----|----------------------------------------|
+| G1 | Daten landen in den Händen von Dritten |
+| G2 | Daten werden unbrauchbar               |
+| G3 | Kein Zugriff mehr auf Daten            |
+
+#### Wahrscheinlichkeiten
+|<!-- -->|<!-- -->|
+|----|----------------------------------------|
+| (5) häufig | in 10% der Projekte |
+| (4) wahrscheinlich | in 1% der Projekte|
+| (3) gelegentlich | in 0,1% der Projekte|
+| (2) entfernt vorstellbar | in 0,01% der Projekte|
+| (1) unvorstellbar| in 0,001% der Projekte|
+
+
+#### Schweregrad
+|<!-- -->|<!-- -->|
+|----|----------------------------------------|
+| (4) katastrophal | Projekt ist nicht mehr durchführbar oder es werden Existenzen zerstört |
+| (3) kritisch| es entsteht hoher finanzieller Schaden oder das Projekt wird stark verzögert|
+| (2) geringfügig | es entsteht geringer finanzieller Schaden (<100€)|
+| (1) unwesentlich | es entsteht kein Schaden|
+
+
+
+#### Ursachen
+|<!-- -->|<!-- -->|
+|----|----------------------------------------|
+| U1 | Es wird keine Identitätsprüfung vor der Datenweitergabe durchgeführt |
+| U2 | es besteht eine Sicherheitslücke im Netzwerk|
+| U3 | keine redundante Datenhaltung|
+| U4 | Manipulation|
+| U5 |menschliches Versagen (durch Übermüdung oder Unwissenheit)|
+| U6 | technischer Defekt|
+
+
+#### Maßnahmen
+|<!-- -->|<!-- -->|
+|----|----------------------------------------|
+| M1 | Daten Pseudonymisieren |
+| M2 | Daten Passwortgeschützt komprimieren|
+| M3 | Backup bei anderem Git-Anbieter|
+
