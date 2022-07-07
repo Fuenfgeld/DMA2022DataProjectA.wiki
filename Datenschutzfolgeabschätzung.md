@@ -79,3 +79,19 @@ Die Risikoanalysematrix ist [hier](https://docs.google.com/document/d/1TL1GiVcZV
 | M2 | Daten Passwortgeschützt komprimieren|
 | M3 | Backup bei anderem Git-Anbieter|
 
+#### Risikobeherrschung
+| Gefährdung | Ursache | Schweregrd | Wahrscheinlichkeit | B | Maßnahme zur Risikobeherrschung | S | W | B |
+|------------|---------|------------|--------------------|---|---------------------------------|---|---|---|
+| G1         | U1      | 2          | 3                  |🟡| M1, M2                          | 2 | 2 | 🟢  |
+| G1         | U2      | 2          | 2                  |  🟢 | -                               | 2 | 2 | 🟢  |
+| G1         | U5      | 2          | 5                  |  🔴 | M1, M2                          | 2 | 4 | 🟡 |
+| G2         | U4      | 4          | 2                  | 🔴  | M3                              | 1 | 2 |  🟢 |
+| G2         | U5      | 4          | 5                  |  🔴 | M3                              | 1 | 4 | 🟢  |
+| G2         | U6      | 4          | 3                  | 🔴  | M3                              | 1 | 3 | 🟢  |
+| G3         | U2      | 4          | 2                  |🔴   | M3                              | 1 | 2 |  🟢 |
+| G3         | U3      | 4          | 2                  |  🔴 | M3                              | 1 | 2 |  🟢 |
+| G3         | U4      | 4          | 2                  |  🔴 | M3                              | 1 | 2 |  🟢 |
+| G3         | U5      | 4          | 5                  |  🔴 | M3                              | 1 | 5 | 🟡  |
+| G3         | U6      | 4          | 3                  |  🔴 | M3                              | 1 | 3 |  🟢 |
+
+
