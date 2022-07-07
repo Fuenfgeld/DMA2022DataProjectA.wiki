@@ -80,7 +80,7 @@ Die Risikoanalysematrix ist [hier](https://docs.google.com/document/d/1TL1GiVcZV
 | M3 | Backup bei anderem Git-Anbieter|
 
 #### Risikobeherrschung
-| Gefährdung | Ursache | Schweregrd | Wahrscheinlichkeit | B | Maßnahme zur Risikobeherrschung | S | W | B |
+| Gefährdung | Ursache | Schweregrad | Wahrscheinlichkeit | B | Maßnahme zur Risikobeherrschung | S | W | B |
 |------------|---------|------------|--------------------|---|---------------------------------|---|---|---|
 | G1         | U1      | 2          | 3                  |🟡| M1, M2                          | 2 | 2 | 🟢  |
 | G1         | U2      | 2          | 2                  |  🟢 | -                               | 2 | 2 | 🟢  |
@@ -94,4 +94,12 @@ Die Risikoanalysematrix ist [hier](https://docs.google.com/document/d/1TL1GiVcZV
 | G3         | U5      | 4          | 5                  |  🔴 | M3                              | 1 | 5 | 🟡  |
 | G3         | U6      | 4          | 3                  |  🔴 | M3                              | 1 | 3 |  🟢 |
 
+#### Nach Risikobeherrschung
+|<!-- -->|<!-- -->|<!-- -->|<!-- -->|<!-- -->|<!-- -->|
+|--------------|---------------|----------------------|--------------|----------------|--------|
+| Katastrophal | 🟢             | 🔴                  | 🔴           | 🔴              | 🔴     |
+| Kritisch     | 🟢             | 🟡                    | 🔴            | 🔴              | 🔴      |
+| geringfügig  | 🟢             | 🟢2                   | 🟡           | 🟡1              | 🔴      |
+| unwesentlich | 🟢             | 🟢4                    | 🟢2            | 🟢1              | 🟡1      |
+|              | unvorstellbar | entfernt vorstellbar | gelegentlich | wahrscheinlich | häufig |
 
