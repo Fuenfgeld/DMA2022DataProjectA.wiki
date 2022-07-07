@@ -30,7 +30,6 @@
 | Rolle | Name/Kontaktdaten | Kommentar |
 | --- | --- | --- |
 | Forscher | Mike Sickmüller, Cedric Jung, Nina Dreher |  |
-| DIZ, optional |  |  |
 | Datenmanager | Mike Sickmüller, Cedric Jung, Nina Dreher | Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten |
 | Externe Partner | keine |  |
 
@@ -54,7 +53,7 @@ Die Daten werden mit den Formaten xy,generiert, xy aufbewahrt und xy verfügbar 
 
 
 ## 3.3 Datendokumentation und Metadaten erstellen
-Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze findet sich [hier](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Beschreibung-der-zu-erhebenden-Forschungsdaten).
+Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze findet sich [hier](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Beschreibung-der-zu-erhebenden-Forschungsdaten). Desweiteren werden die Metadaten in einem XML Schema zur VErfügung gestellt.
 
 Eine zusätzliche Dokumentation der Forschungsdaten erfolgt über Schlagwörter nach fachspezifischen Thesauri xy
 
@@ -63,14 +62,13 @@ Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente 
 * Auflistung aller relevanten Methoden, Programme, log-files
 * Auflistung der Ergebnisdateien
 
-Metadaten werden in einem XML Schema zur Verfügung gestellt.
 
 
 ## 3.4 Data Sharing
 ### A.	Publikation, Verfügbarmachung der Daten
 Alle Daten werden verfügbar gemacht. Aber es wird verschiedene Zugriffslevel geben. Anonymisierte Daten sind offen verfügbar. Sensitive Daten sind nicht öffentlich zugänglich aufgrund des Datenschutzgesetzes. Zugang kann beantragt werden über …
 
-Die Verfügbarmachung und Bereitstellung der Daten erfolgt über das Repositorium xx.
+Die Verfügbarmachung und Bereitstellung der Daten erfolgt über das [Repositorium](https://github.com/Fuenfgeld/DMA2022DataProjectA/tree/main/Daten).
 
 Lizenztyp: Creative Commons CC BY Lizenz.
 
@@ -83,7 +81,7 @@ Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden
 
 Die zu erwartende Gesamtgröße beträgt maximal xx GB.
 
-Zusätzlich werden alle Daten intern abgelegt unter ….
+Zusätzlich werden alle Daten intern abgelegt unter GitLab.
 
 ### 3.5 Datenschutzfolgeabschätzung
 
