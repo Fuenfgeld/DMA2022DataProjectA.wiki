@@ -13,7 +13,7 @@
 | Projekt ID | - |
 | Projektname | COVDAF |
 | Projekttitel | Untersuchung über den Zusammenhang von Covid Erkrankungen und Immunisierungen sowie weiteren Faktoren |
-| Projektbeschreibung mit Datensatzbeschreibung |  |
+| Projektbeschreibung mit Datensatzbeschreibung | [Forschungsfrage](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Forschungsfrage) |
 | Projektlaufzeit (Beginn/Ende) | 02-06-2022 - 07-07-2022 |
 | Forschungsförderer und –programm bzw. Eigenfinanzierung | Forschung erfolgt durch Eigenfinanzierung |
 | Projektleiter COVDAF | Nina Dreher, Cedric Jung, Mike Sickmüller |
