@@ -7,9 +7,9 @@
 
 | Pfad | Dateiname | Sprache/Dateiformat | Ausführungsumgebung | Datenzugriff | Zweck |
 |----|-----|----|-----|----|-----|
-| `.` | [`.gitignore`](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/.gitignore) |  |  |  |  |
-| `.` | [`LICENSE`](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/LICENSE) |  |  |  |  |
-| `.` | [`README.md`](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/README.md) |  |  |  |  |
+| `.` | [`.gitignore`](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/.gitignore) |  | Github |  | GitHub Systemdatei |
+| `.` | [`LICENSE`](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/LICENSE) |  | Github |  | Repository Lizenz: MIT License |
+| `.` | [`README.md`](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/README.md) | Markdown Language | Github |  | Repository Readme |
 | `.` | [`analyse.ipynb`](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/analyse.ipynb) |  |  |  |  |
 | `.` | [`create_data_warehouse.ipynb`](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/create_data_warehouse.ipynb) |  |  |  |  |
 | `Daten/` | [`careplans.csv`](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/Daten/careplans.csv) |  |  |  |  |
