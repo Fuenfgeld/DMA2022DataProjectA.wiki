@@ -19,4 +19,5 @@
          * [Mappingtabelle observations](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Mappingtabelle-observations)
          * [Mappingtabelle patients](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Mappingtabelle-patients)
          * [Mappingtabelle faktentabelle](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Mappingtabelle-faktentabelle)
+   * [Datenintegrität und Datenqualität](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Datenqualit%C3%A4t-und-Datenintegrit%C3%A4t)
    * [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Datenschutzfolgeabsch%C3%A4tzung)
