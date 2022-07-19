@@ -13,4 +13,3 @@
 | observations | covid19 | Labor- und Vitalwerte | Zusammenhang Impfung und Coronaverlauf |
 | patients | alle | Patientendaten | Unterschiede im Krankheitsverlauf bei Ethnie |
 | medications | alle | Medikamente | Alle |
-|  |  |  |  |
