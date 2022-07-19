@@ -12,7 +12,6 @@
 | conditions | covid19 | Symptome | Zusammenhang Impfung und Coronaverlauf |
 | immunizations | covid19 | Impfungen | Zusammenhang Impfung und Coronaverlauf |
 | observations | covid19 | Labor- und Vitalwerte | Zusammenhang Impfung und Coronaverlauf |
-| disease | alle | Diagnosen | Unterschiede Patienten mit/ohne Vorerkrankungen |
-| patients | alle | Patientendaten | Unterschiede im Krankheitsverlauf bei Geschlecht/Ethnie |
+| patients | alle | Patientendaten | Unterschiede im Krankheitsverlauf bei Ethnie |
 | medications | alle | Medikamente | Alle |
 |  |  |  |  |
