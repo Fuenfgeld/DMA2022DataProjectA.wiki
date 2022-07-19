@@ -4,17 +4,17 @@ Grundlage für das COVDAF Projekt sind die in der Kohortenstudie von Massachuset
 
 | Datei | Beschreibung | 
 | --- | --- |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+| `careplans.csv` |  |
+| `conditions.csv` |  |
+| `devices.csv` |  |
+| `encounters.csv` |  |
+| `imaging_studies.csv` |  |
+| `immunizations.csv` |  |
+| `` |  |
+| `` |  |
+| `` |  |
+| `` |  |
+| `` |  |
+| `` |  |
+| `` |  |
+| `` |  |
