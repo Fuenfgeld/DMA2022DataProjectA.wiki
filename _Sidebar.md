@@ -1,6 +1,7 @@
 * [Inhaltsverzeichnis](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Inhaltsverzeichnis)
 * [Wiki Home](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki)
    * [Übersicht über Github Repository](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/%C3%9Cbersicht-%C3%BCber-Github-Repository)
+   * [Systemumgebung](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Systemumgebung)
 * [Forschungsfrage](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Forschungsfrage)
 * [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Datenmanagementplan)
    * [Beschreibung der Forschungsdaten](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Beschreibung-der-zu-erhebenden-Forschungsdaten)
