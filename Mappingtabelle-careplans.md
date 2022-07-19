@@ -1,12 +1,14 @@
 Spaltenname | Datentyp | Beschreibung | Quelldatenbank | Quelltabelle | Quellspalte |
 -- | -- | -- |-- | -- | -- |
-Id | STRING | PRIMARY KEY | SourceDB | od_careplans | id |
-START | DATE |  | SourceDB | od_careplans | start |
-STOP | DATE |  | SourceDB | od_careplans | stop |
-PATIENT | STRING | FOREIGN KEY | SourceDB | od_careplans | patient_id |
-ENCOUNTER | STRING | FOREIGN KEY | SourceDB | od_careplans | encounter_id |
-CODE | STRING |  | SourceDB | od_careplans | code |
-DESCRIPTION | STRING |  | SourceDB | od_careplans | description |
-REASONCODE | STRING |  | SourceDB | od_careplans | reasoncode |
-REASONDESCRIPTION | STRING |  | SourceDB | od_careplans | reasondescription |
+Id | STRING PRIMARY KEY | Primärer Schlüssel. Eindeutiger Identifikator des Pflegeplans. | SourceDB | od_careplans | Id |
+START | DATE | Datum Pflegeplanbeginn | SourceDB | od_careplans | Start |
+STOP | DATE | Datum Pflegeplanende | SourceDB | od_careplans | Stop |
+PATIENT | STRING | Fremdschlüssel zum Patienten. | SourceDB | od_careplans | Patient |
+ENCOUNTER | STRING | Fremdschlüssel zum Encounter, bei dem der Pflegeplan initiiert wurde. | SourceDB | od_careplans | Encounter |
+CODE | STRING | Code aus SNOMED-CT | SourceDB | od_careplans | Code |
+DESCRIPTION | STRING | Beschreibung des Pflegeplans. | SourceDB | od_careplans | Description |
+REASONCODE | STRING | Diagnoseschlüssel aus SNOMED-CT, auf den sich dieser Versorgungsplan bezieht. | SourceDB | od_careplans | ReasonCode |
+REASONDESCRIPTION | STRING | Beschreibung des Grundcodes (ReasonCode). | SourceDB | od_careplans | ReasonCescription |
+PATIENT | STRING FOREIGN KEY | Fremdschlüssel zum Patienten. | SourceDB | od_patients | Id |
+Encounter | STRING FOREIGN KEY | Fremdschlüssel zum Encounter, bei dem der Pflegeplan initiiert wurde. | SourceDB | od_encounters | Id |
 
