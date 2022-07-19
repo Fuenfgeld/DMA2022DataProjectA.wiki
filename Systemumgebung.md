@@ -20,7 +20,6 @@ Zusätzlich müssen die Packages
 
 installiert werden. Hierfür kann die [Requirements.txt](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/requirements.txt) genutzt werden. Zum insallieren der Packages wird pip in Verbindung mit einem Virtual Environment empfohlen. 
 
-## Anleitung zum Ausführen des Codes
 Schritt 1 und 2 entfallen, falls eine Datenbank anstatt der Rohdaten zur Verfügung gestellt wurde. Die im vorherigen Abschnitt erwähnten Packages müssen für das Ausführen installiert sein.
 
 1. Nach dem Clonen der Repo muss zuerst die Datei [create_data_warehouse.ipynb](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/Code/create_data_warehouse.ipynb) ausgeführt werden. 
