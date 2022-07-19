@@ -48,7 +48,7 @@ Dateien sind eindeutig identifiziebar und versioniert gemäß der Namenskonventi
 
 Die Daten werden mit den Formaten xy,generiert, xy aufbewahrt und xy verfügbar gemacht.
 
-
+---_----->  [Datenintegrität und Datenqualität](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Datenqualit%C3%A4t-und-Datenintegrit%C3%A4t)
 
 
 
