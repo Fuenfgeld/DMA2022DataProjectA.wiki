@@ -1,5 +1,5 @@
 Spaltenname | Datentyp | Beschreibung | Quelldatenbank | Quelltabelle | Quellspalte |
--- | -- | -- |-- | -- | -- | -- 
+-- | -- | -- | -- | -- | -- |
 Id | STRING PRIMARY KEY | Primärschlüssel. Eindeutiger Identifikator des Patienten. | SourceDB | od_patients | Id |
 BIRTHDATE| DATE | Das Geburtsdatum des Patienten. | SourceDB | od_patients | BirthDate |
 DEATHDATE | DATE | Das Datum, an dem der Patient gestorben ist. | SourceDB | od_patients | DeathDate |
