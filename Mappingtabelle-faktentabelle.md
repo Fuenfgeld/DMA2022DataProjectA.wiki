@@ -1,3 +1,6 @@
+Die Faktentabelle ist das zentrale Element in unserem erstellten [Sternschema](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/Dokumentation/Entwurf_Sternschema(1).pdf). Sie enthält sämtliche Referenzen zu den weiteren benötigten Tabellen.
+
+
 Spaltenname | Datentyp | Beschreibung | Eigenschaft | Quelldatenbank | Quelltabelle | Quellspalte |
 -- | -- | -- |-- | -- | -- | -- |
 patient_ID | STRING | Primärschlüssel. Eindeutiger Identifikator des Patienten | FOREIGN KEY | SQL_Datawarehouse | [Mappingtabelle patients](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Mappingtabelle-patients) | Id |
@@ -10,4 +13,3 @@ STOP | DATE | Gegebenenfalls das Datum, an dem Pflegeplan/Diagnose endet. |  | S
 observation_code | INT | Beobachtung oder Laborcode aus LOINC | FOREIGN KEY | SQL_Datawarehouse | [Mappingtabelle observations](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Mappingtabelle-observations) | observation_code |
 
 
-![Sternschema](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/Dokumentation/Entwurf_Sternschema(1).pdf)
