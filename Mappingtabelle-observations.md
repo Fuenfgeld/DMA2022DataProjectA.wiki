@@ -1,4 +1,4 @@
-Patientenbezogene Messwerte wie Laborparameter und Vitalzeichen als Teil des [Sternschemas](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/Dokumentation/Entwurf_Sternschema(1).pdf)
+Patientenbezogene Messwerte wie Laborparameter und Vitalzeichen als Teil des [Sternschemas](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/Dokumentation/Entwurf_Sternschema.pdf)
 
 
 Spaltenname | Datentyp | Beschreibung | Quelldatenbank | Quelltabelle | Quellspalte |
