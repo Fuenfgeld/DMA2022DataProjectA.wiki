@@ -18,11 +18,7 @@
 | Forschungsförderer und –programm bzw. Eigenfinanzierung | Forschung erfolgt durch Eigenfinanzierung |
 | Projektleiter COVDAF | Nina Dreher, Cedric Jung, Mike Sickmüller |
 | Studienleiter (Principal Investigator), falls bekannt ORCID | Dr. Maximilian Fünfgeld, 0000-0002-6720-9795 |
-| Zuständige Ethikkommission,Votum | Ethikkommission der Hochschule Mannheim, Votum vom 3.1.22 Nr: 123456 |
-| Relevante Policies (falls vorhanden) | - |
-| Zu beachtende Vorgaben von Dritten, optional | - |
 | Geplantes Publikationsdatum / Zeitraum der Datenpublikation | Juli 2022 |
-| Geplante Kosten (falls Kosten nicht durch Dritte getragen werden, z.B. für Datenmanagement (FAIRe Daten), Archivierung) | Kosten werden getragen von der Hochschule Mannheim |
 | Datum der Erstellung/Änderung DMP, Version | 02.06.2022, Version 1.0 |
 
 <a name="verantwortlichkeiten"></a>
@@ -35,29 +31,28 @@
 
 <a name="datenmanagement"></a>
 # 3. Datenmanagement
+Hier werden alle wichtigen Informationen, die das Datenmanagement betreffen gesammelt. 
 ## 3.1 Datenerhebung (Daten generieren und bearbeiten)
-Die Daten wurden im Rahmen einer Cohortenstudie über alle Krankenhäuser im Bundesstaat Massachusetts angelegt. Im Rahmen einer retrospektiven Studie soll ermittelt werden, ob Influenza geimpfte Personen einen besseren Covid-19 Krankheitsverlauf erfahren haben. Zusätzlich soll ermittelt werden, ob und welche weiteren Risikofaktoren (weitere Krankheiten, Alter, Ethnie, Geschlecht, ...) eine Auswirkungen auf den Krankheitsverlauf mit Covid-19 haben. 
+Die Daten wurden im Rahmen einer Studie vom Sacred Heart Hospital in San DiFrangeles, Kalifornien erhoben. Im Rahmen einer retrospektiven Studie soll ermittelt werden, ob Influenza geimpfte Personen einen besseren Covid-19 Krankheitsverlauf erfahren haben. Zusätzlich soll ermittelt werden, wie sich die Etnie des Patienten auf den Krankheitsverlauf mit Covid-19 auswirkt. 
 
 
 
 ## 3.2 Datenspeicherung und Datenzugriff
 ### A.	Datenorganisation inklusive Versionierung
-Die Ordnerstruktur ist hierarchisch klar organisiert.
-Dateien sind eindeutig identifiziebar und versioniert gemäß der Namenskonvention:
-<Projektname>_<Datensatzname>_ID_Version
+Die [Ordnerstruktur](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/%C3%9Cbersicht-%C3%BCber-Github-Repository) ist hierarchisch klar organisiert. Die Versionierung findet über Github statt.
 
-Die Daten werden mit den Formaten xy,generiert, xy aufbewahrt und xy verfügbar gemacht.
+Die Daten werden als CSV-Dateien generiert, sie werden im Rahmen dieses Projektes CSV-Dateien Roh gespeichert und anonymisiert und bereinigt in einer SQL-Datenbank gespeichert. Anschließend werden sie mit Python ausgewertet. 
 
 
-## 3.3 Datendokumentation und Metadaten erstellen
-Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze findet sich [hier](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Beschreibung-der-zu-erhebenden-Forschungsdaten). Desweiteren werden die Metadaten in einem XML Schema zur VErfügung gestellt.
+## 3.3 Datendokumentation erstellen
+Eine Dokumentation der Forschungsdaten findet sich [hier](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Beschreibung-der-zu-erhebenden-Forschungsdaten).
 
-Eine zusätzliche Dokumentation der Forschungsdaten erfolgt über Schlagwörter nach fachspezifischen Thesauri xy
 
 Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente und Formate und Metadaten:
-* Auflistung aller generierten relevanten (Roh-) Datensätze 
-* Auflistung aller relevanten Methoden, Programme, log-files
-* Auflistung der Ergebnisdateien
+* Auflistung aller generierten relevanten [(Roh-) Datensätze](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Quelldaten) 
+* Auflistung aller relevanten [Programme](https://github.com/Fuenfgeld/DMA2022DataProjectA/tree/main/Code), [log-files](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/Logs/log.txt)
+* Auflistung der Ergebnisdateien: [komplette Analyse](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/Code/analyse.ipynb), nur die [Plots](https://github.com/Fuenfgeld/DMA2022DataProjectA/tree/main/Dokumentation/Bilder_analyse)
+
 
 
 
