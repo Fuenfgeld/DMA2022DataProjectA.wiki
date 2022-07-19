@@ -18,5 +18,5 @@
          * [Mappingtabelle medications]()
          * [Mappingtabelle observations]()
          * [Mappingtabelle patients](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Mappingtabelle-patients)
-         * [Mappingtabelle faktentabelle]()
+         * [Mappingtabelle faktentabelle](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Mappingtabelle-faktentabelle)
    * [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Datenschutzfolgeabsch%C3%A4tzung)
