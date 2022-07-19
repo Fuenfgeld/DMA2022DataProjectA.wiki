@@ -2,7 +2,7 @@
 1. Die Daten werden in diesem Github Repo im Ordner (Daten)[https://github.com/Fuenfgeld/DMA2022DataProjectA/tree/main/Daten] aufbewahrt, sowie zusätzlich in einem zweiten Repo als Backup
 2. Die Sicherheit wird hierbei durch Github gewährleistet.
 
-##Entwicklung
+## Entwicklung
 1. Die Entwicklung der Software geschieht gemeinsam über Github
 
 ## Ausführen des Codes
