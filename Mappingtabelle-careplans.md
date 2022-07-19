@@ -3,11 +3,10 @@ Spaltenname | Datentyp | Beschreibung | Quelldatenbank | Quelltabelle | Quellspa
 Id | STRING | PRIMARY KEY | SourceDB | od_careplans | id |
 START | DATE |  | SourceDB | od_careplans | start |
 STOP | DATE |  | SourceDB | od_careplans | stop |
-PATIENT | STRING |  | SourceDB | od_careplans |  |
-ENCOUNTER | STRING |  | SourceDB | od_careplans |  |
+PATIENT | STRING | FOREIGN KEY | SourceDB | od_careplans | patient_id |
+ENCOUNTER | STRING | FOREIGN KEY | SourceDB | od_careplans | encounter_id |
 CODE | STRING |  | SourceDB | od_careplans | code |
 DESCRIPTION | STRING |  | SourceDB | od_careplans | description |
 REASONCODE | STRING |  | SourceDB | od_careplans | reasoncode |
 REASONDESCRIPTION | STRING |  | SourceDB | od_careplans | reasondescription |
-PATIENT | STRING | FOREIGN KEY | SourceDB | od_careplans | patient_id |
-Encounter | STRING | FOREIGN KEY | SourceDB | od_careplans | encounter_id |
+
