@@ -3,9 +3,9 @@ Spaltenname | Datentyp | Beschreibung | Quelldatenbank | Quelltabelle | Quellspa
 condition_code | INTEGER PRIMARY KEY AUTOINCREMENT | Primärschlüssel | - | - | - |
 START | DATE | Diagnosedatum | SourceDB | od_conditions | Start |
 STOP | DATE | Gegebenenfalls das Datum, an dem der Zustand behoben wurde. | SourceDB | od_conditions | Stop |
-PATIENT | STRING | Fremdschlüssel zum Patienten. |  | od_conditions | Patient_id |
+PATIENT | STRING | Fremdschlüssel zum Patienten. | SourceDB | od_conditions | Patient_id |
 ENCOUNTER | STRING | Fremdschlüssel zum Encounter, bei dem die Krankheit diagnostiziert wurde. | SourceDB | od_conditions | Encounter_id |
 CODE | STRING | Diagnose code aus SNOMED-CT | SourceDB | od_conditions | Code |
-DESCRIPTION | STRING | Beschreibung der Erkrankung. |  | od_conditions | Description |
+DESCRIPTION | STRING | Beschreibung der Erkrankung. | SourceDB | od_conditions | Description |
 PATIENT | STRING FOREIGN KEY |  | SourceDB | patients | Id |
 Encounter | STRING FOREIGN KEY |  | SourceDB | encounters | Id |
