@@ -1,3 +1,6 @@
+In dieser Tabelle sind sämtliche Patientenbezogene Daten, welche für die Pflegeplanung und deren Ziele notwendig sind, enthalten. Diese ist Teil unseres [Sternschemas](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/Dokumentation/Entwurf_Sternschema(1).pdf)
+
+
 Spaltenname | Datentyp | Beschreibung | Quelldatenbank | Quelltabelle | Quellspalte |
 -- | -- | -- |-- | -- | -- |
 Id | STRING PRIMARY KEY | Primärer Schlüssel. Eindeutiger Identifikator des Pflegeplans. | SourceDB | od_careplans | Id |
