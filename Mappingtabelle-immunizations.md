@@ -1,3 +1,6 @@
+Patientenbezogene Impfdaten als Teil des [Sternschemas](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/Dokumentation/Entwurf_Sternschema(1).pdf)
+
+
 Spaltenname | Datentyp | Beschreibung | Quelldatenbank | Quelltabelle | Quellspalte |
 -- | -- | -- |-- | -- | -- |
 immunization_code | INTEGER PRIMARY KEY AUTOINCREMENT | Primärschlüssel für Impfungen | - | - | - |
