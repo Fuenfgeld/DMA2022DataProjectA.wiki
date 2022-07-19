@@ -58,22 +58,17 @@ Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente 
 
 ## 3.4 Data Sharing
 ### A.	Publikation, Verfügbarmachung der Daten
-Alle Daten werden verfügbar gemacht. Aber es wird verschiedene Zugriffslevel geben. Anonymisierte Daten sind offen verfügbar. Sensitive Daten sind nicht öffentlich zugänglich aufgrund des Datenschutzgesetzes. Zugang kann beantragt werden über …
+Alle Daten werden verfügbar gemacht. Aber es wird verschiedene Zugriffslevel geben. Anonymisierte Daten sind offen verfügbar. Sensitive Daten sind nicht öffentlich zugänglich aufgrund des Datenschutzgesetzes. Zugang kann beantragt werden per [E-mail](mailto:dummymail@dummymail.de)
 
-Die Verfügbarmachung und Bereitstellung der Daten erfolgt über das [Repositorium](https://github.com/Fuenfgeld/DMA2022DataProjectA/tree/main/Daten).
+Die Verfügbarmachung und Bereitstellung der Daten erfolgt über das [Repositorium](https://github.com/Fuenfgeld/DMA2022DataProjectA/).
 
-Lizenztyp: Creative Commons CC BY Lizenz.
-
-Urheberrechte: ?
+Lizenztyp: [Lizenz](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/LICENSE).
 
 
 
 ### B.	Langzeitarchivierung
-Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden die Forschungsdaten für mind. 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über das HLU in der heiCloud der Universität Heidelberg. Zusätzlich werden die Projektergebnisse und alle relevanten Forschungsdaten für xx Jahre wo abgelegt.
-
-Die zu erwartende Gesamtgröße beträgt maximal xx GB.
-
-Zusätzlich werden alle Daten intern abgelegt unter GitLab.
+Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden die Forschungsdaten für mind. 10 Jahre archiviert. Zur Archivierung wird Github genutzt.
+Die zu erwartende Gesamtgröße beträgt maximal 0,5 GB.
 
 ### 3.5 Datenschutzfolgeabschätzung
 
