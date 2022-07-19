@@ -4,10 +4,10 @@ Grundlage für das COVDAF Projekt sind die in der Kohortenstudie von Massachuset
 
 | Datei | Beschreibung | 
 | --- | --- |
-| `careplans.csv` |  |
-| `conditions.csv` |  |
+| [`careplans.csv`](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/od_careplans) |  |
+| [`conditions.csv`](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/od_conditions) |  |
 | `devices.csv` |  |
-| `encounters.csv` |  |
+| `diseases.csv`|  |
 | `imaging_studies.csv` |  |
 | `immunizations.csv` |  |
 | `` |  |
