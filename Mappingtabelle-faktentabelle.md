@@ -1,4 +1,4 @@
-Die Faktentabelle ist das zentrale Element in unserem erstellten [Sternschema](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/Dokumentation/Entwurf_Sternschema(1).pdf). Sie enthält sämtliche Referenzen zu den weiteren benötigten Tabellen.
+Die Faktentabelle ist das zentrale Element in unserem erstellten [Sternschema](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/Dokumentation/Entwurf_Sternschema.pdf). Sie enthält sämtliche Referenzen zu den weiteren benötigten Tabellen.
 
 
 Spaltenname | Datentyp | Beschreibung | Eigenschaft | Quelldatenbank | Quelltabelle | Quellspalte |
