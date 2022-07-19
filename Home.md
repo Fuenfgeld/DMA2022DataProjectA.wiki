@@ -25,3 +25,6 @@ Für die Planung für das Projekt bzw. für die einzelnen Sprints nutzen wir das
 ----
 ## Forschungsfrage
 Die Forschungsfrage die wir beantworten möchten ist [hier](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Forschungsfrage) zu finden.
+
+## Analyse
+[Hier](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Analyse) kann das Ergebnis der Analyse betrachtet werden.
