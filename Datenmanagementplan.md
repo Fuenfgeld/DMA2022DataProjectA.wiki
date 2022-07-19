@@ -27,7 +27,7 @@
 | --- | --- | --- |
 | Forscher | Mike Sickmüller, Cedric Jung, Nina Dreher |  |
 | Datenmanager | Mike Sickmüller, Cedric Jung, Nina Dreher | Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten |
-| Externe Partner | keine |  |
+
 
 <a name="datenmanagement"></a>
 # 3. Datenmanagement
@@ -58,7 +58,7 @@ Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente 
 
 ## 3.4 Data Sharing
 ### A.	Publikation, Verfügbarmachung der Daten
-Alle Daten werden verfügbar gemacht. Aber es wird verschiedene Zugriffslevel geben. Anonymisierte Daten sind offen verfügbar. Sensitive Daten sind nicht öffentlich zugänglich aufgrund des Datenschutzgesetzes. Zugang kann beantragt werden per [E-mail](mailto:dummymail@dummymail.de)
+Alle Daten werden verfügbar gemacht. Aber es wird verschiedene Zugriffslevel geben. Anonymisierte Daten sind offen verfügbar. Sensitive Daten sind nicht öffentlich zugänglich aufgrund des Datenschutzgesetzes. Zugang kann per [E-mail](mailto:dummymail@dummymail.de) beantragt werden.
 
 Die Verfügbarmachung und Bereitstellung der Daten erfolgt über das [Repositorium](https://github.com/Fuenfgeld/DMA2022DataProjectA/).
 
