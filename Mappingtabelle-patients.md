@@ -1,3 +1,6 @@
+Patientendaten als Masterdatei in unserem [Sternschema](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/Dokumentation/Entwurf_Sternschema(1).pdf)
+
+
 Spaltenname | Datentyp | Beschreibung | Quelldatenbank | Quelltabelle | Quellspalte |
 -- | -- | -- | -- | -- | -- |
 Id | STRING PRIMARY KEY | Primärschlüssel. Eindeutiger Identifikator des Patienten. | SourceDB | od_patients | Id |
