@@ -8,6 +8,7 @@ Um die Qualität der Daten und deren Integrität zu Messen werden insgesamt drei
 
 
 # Technische Umsetzung
+Der Code für die technische Umsetzung ist [hier](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/Testing/daten_qualitaet.ipynb) zu finden. 
 1. Leere bzw. NaN Zellen werden mithilfe der Pandas Funktion isnull() gezählt. In den Tabellen wurden 188.037 NaN Werte gefunden, von denen 74.287 sich in einer STOP Column befinden und somit ignoriert werden können. Weitere NaN Werte befinden sich in der careplans und in der immunizations Tabelle, jeweils in den Columns REASONCODE und REASONDESCRIPTION. Diese Columns sind für die Beantwortung der Forschungsfrage nicht von Belang und können somit ignoriert werden. Das Selbe gilt für die Werte in den Columns ENCOUNTER und UNITS der observations Tabelle. In der patients Tabelle sind 10.000 NaN Werte in der Spalte DEATHDATE zu finden, da für den entsprechenden Patienten bisher kein Todesdatum erfasst werden konnte, entweder weil er noch lebt oder weil die Daten hier unvollständig sind. Die restlichen NaN Werte in der Patiententabelle würden durch die Anonymisierung der Daten sowieso unkenntlich gemacht werden und können deshalb auch ignoriert werden.
 
 2. Es wurden keine Duplikate gefunden.
