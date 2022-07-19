@@ -1,6 +1,6 @@
 * Besteht ein korrelierter Zusammenhang zwischen Influenza Impfungen und der Anzahl an Coronatoten? 
 (Einfacher Formuliert: Ist die Wahrscheinlichkeit an Corona zu sterben mit einer Influenzaimpfung geringer?)
-   * Gibt es dabei Unterschiede zwischen Ethnie?
+   * Gibt es dabei Unterschiede zwischen unterschiedlichen Ethnien?
 
 
 # Was ist weiterhin zu Beachten/Anmerkungen:
