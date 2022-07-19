@@ -5,23 +5,16 @@ Die erhobenen Daten wurden im Rahmen einer Kohortenstudie über den gesamten Bun
 ### B. Folgende Daten wurden erhoben:
 Es wurden für die folgenden Erkrankungen Daten erfasst:
 
-Erkrankung | Beschreibung| Daten vollständig? |
+Erkrankung | Beschreibung|  |
 -- | -- | -- |
-Allergie |  |  | 
-Allergie |  |  | 
-Allergie |  |  | 
-Allergie |  |  | 
-Allergie |  |  | 
-
-
-* Allergie
-* Asthma
-* Mammakarzinom
-* Kolonkarzinom
-* COVID-19
-* Dermatitis
-* Lungenkarzinom
-* Metabolisches Syndrom
+[Allergie](https://www.pschyrembel.de/Allergie/K0224/doc/) | Spezifische, krankhaft ü­ber­schießen­de [Im­mun­re­ak­ti­on](https://www.pschyrembel.de/Allergie/K0224) und Im­mun­re­ak­tions­fähig­keit gegenü­ber kör­perfremden, un­schädlichen und zuvor tole­rier­ten Substan­zen, die als [Al­ler­gen](https://www.pschyrembel.de/Allergen/K0223) er­kannt werden. Klinisch kommt es nach Antigen­kontakt, Sensibilisierungs­phase und er­neu­ter Antigen­ex­positi­on häu­fig zu [Rhi­nitis](https://www.pschyrembel.de/Rhinitis/K0JV5) und [Ur­tikaria](https://www.pschyrembel.de/Urtikaria/K0NEC), selten als le­bens­bedroh­liche Folge zum [ana­phylaktischen Schock](https://www.pschyrembel.de/Anaphylaktischer%20Schock/K0KHM). Ab­zu­grenzen sind [Pseudoal­lergie](https://www.pschyrembel.de/Pseudoallergie/K0HWR) und [In­tole­ranz](https://www.pschyrembel.de/Intoleranz/K0B0Q). |  | 
+[Asthma](https://www.pschyrembel.de/Asthma/K032V/doc/) | An­falls­weise auf­treten­de hoch­gradige Atem­not. Un­terschieden wird das [Asthma bronchiale](https://www.pschyrembel.de/Asthma%20bronchiale/K032W) (Asthma im engeren Sin­ne), ei­ne ent­zünd­liche obstruktive Atem­wegs­erkrankung, vom [Asthma cardia­le](https://www.pschyrembel.de/Asthma%20cardiale/K032X), ei­ner Atem­not bei kardi­al bedingter Stauungs­lunge. |  | 
+[Mammakarzinom](https://www.pschyrembel.de/Mammakarzinom/K0DMW/doc/) | [Karzinom](https://www.pschyrembel.de/Karzinom/K0BFS) der Brust­drüse ([Mamma](https://www.pschyrembel.de/Mamma/K0DMN)). Ein Mamm­akarzinom ist die mit Abstand häu­figs­te Krebserkrankung bei Frauen. Häu­figs­tes Frühsymptom ist ei­ne palpa­ble in­dolen­te Resistenz in der Brust. Behandelt wird operativ und/oder systemisch ü­ber Hormon­the­rapie, Chemo­therapie und Strahlen­the­rapie. Bei Frauen liegt die 5-Jahres-Ü­ber­lebens­rate bei ca. 84 %. |  | 
+[Kolonkarzinom](https://www.pschyrembel.de/Kolonkarzinom/K0BFU/doc/) | Bös­ar­tige Krebserkrankung von [Dick­darm](https://www.pschyrembel.de/Verdauungstrakt/T004V) oder [Mast­darm](https://www.pschyrembel.de/Verdauungstrakt/T004V), zweit­häu­figs­te Krebserkrankung in Deutschland. Da das KRK aus gut­ar­tigen Vor­läu­fer­stadi­en ent­steht ([Adenom-Karzinom-Sequenz](https://www.pschyrembel.de/Adenom-Karzinom-Sequenz/K01NB)), kön­nen vie­le Fäl­le durch ei­ne [Früherkennung](https://www.pschyrembel.de/Fr%C3%BCherkennung/T01PL) ver­hindert werden. Die Pro­gnose hängt von der Tumo­r­aus­breitung ab. |  | 
+[COVID-19](https://www.pschyrembel.de/COVID-19/A0TJ7/doc/) | In­fektionserkrankung durch das SARS-Coro­na­virus-2 (SARS-CoV-2). Ty­pisch sind Fie­ber, trockener Husten und an­de­re Erkäl­tungs­symptome, seltener schwe­re Ver­läu­fe mit [Atem­not](https://www.pschyrembel.de/Dyspnoe/K06FA), [Pneumonie](https://www.pschyrembel.de/Pneumonie/K0HBL) und [Lungen­versagen](https://www.pschyrembel.de/Acute%20Respiratory%20Distress%20Syndrome/K02U4). The­rapiert wird je nach Schwere­grad bis hin zur in­tensiv­medizinischen Ü­ber­wa­chung und ma­schinel­ler Be­atmung. Sars-CoV-2-Impfstoffe stehen als Prophyla­xe zur Ver­fü­gung. |  | 
+[Dermatitis](https://www.pschyrembel.de/Dermatitis/K05QE/doc/) | Ver­wen­deter Ober­be­griff für Ent­zün­dungs­re­ak­tionen der Haut (Epi­dermis und obe­re Dermis) auf chemische, physikali­sche, mi­kro­bi­el­le oder parasitä­re No­xen so­wie im Rah­men an­derer Hauterkrankungen. Un­terschieden werden akute und chronische Dermatitis. Die Klassifikati­on ist mög­lich nach Lo­kali­sati­on, Morphologie, Kinetik, Le­bensal­ter oder Ätio­logie. |  | 
+[Lungenkarzinom](https://www.pschyrembel.de/Lungenkarzinom/K0461/doc/) | Karzinom der [Lunge](https://www.pschyrembel.de/Lunge/K0DBX), ü­ber­wie­gend aus­gehend von bronchialen ([broncho­genes Karzinom](https://www.pschyrembel.de/Lungenkarzinom/K0461)), seltener von Alveola­repitheli­en ([Adenokarzinom](https://www.pschyrembel.de/Adenokarzinom/K01N6)). Betroffen sind zu 90 % star­ke Raucher. Erst­symptome sind Husten, Hä­mo­pty­sen und Lei­stungs­knick. Behandelt wird je nach Tumor­stadium und -zell­typ mit ei­ner Kombi­nati­on aus Resekti­on und Chemo­therapie. Die Pro­gnose ist schlecht. |  | 
+[Metabolisches Syndrom](https://www.pschyrembel.de/Metabolisches%20Syndrom/K0M36/doc/) | Kombi­nati­on von ab­domina­ler [Adiposi­tas](https://www.pschyrembel.de/Adipositas/T00G5), Glukose­toleranz­störung oder [Diabetes mel­li­tus](https://www.pschyrembel.de/Diabetes%20mellitus/K05U4) Typ 2, Fett­stoff­wech­selstörung und [ar­terieller Hypertonie](https://www.pschyrembel.de/Arterielle%20Hypertonie/K0ACE). Das Metaboli­sche Syn­drom gilt als besonders hoher Risiko­faktor für [Ar­terio­sklerose](https://www.pschyrembel.de/Atherosklerose/K02X0). |  | 
 
 
 
