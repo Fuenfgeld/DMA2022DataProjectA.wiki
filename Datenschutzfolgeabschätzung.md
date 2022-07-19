@@ -1,10 +1,10 @@
 # COVDAF
 ## Kurzbeschreibung
-Ziel des Projektes ist es herauszufinden, ob ein korrelierter Zusammenhang zwischen Influenza Impfungen und dem Covid-Verlauf besteht. Weiterhin soll erforscht werden, ob es Unterschiede bei Patienten mit bzw. ohne Vorerkrankungen gibt, oder Unterschiede zwischen Ehnien und Geschlecht existieren.
+Im Rahmen dieses Projekts soll die Frage beantwortet werden, ob es einen Zusammenhang zwischen der Influenzaimpfung und der Anzahl der COVID-19 Todesfälle gibt. Zusätzlich soll beantwortet werden, ob verschiedene Ethnien stärker von dem Virus betroffen sind. 
 
 ## Personenbezogene Daten
 Wir erfassen diverse Personenbezogene Daten wie: 
-Name, Geburtstag, Todestag, Ausweisnummer, Geburtsort, vollständige Adresse, austehende und bezahlte Kosten, Behandlungspläne, Symptome, Impfstatus, Arzneimitteleinnahme und Labor sowie Vitalwerte.
+Name, Geburtstag, Todestag, Ausweisnummer, Geburtsort, vollständige Adresse, austehende und bezahlte Kosten, Behandlungspläne, Symptome, Impfstatus, Arzneimitteleinnahme und Labor sowie Vitalwerte. Die Daten werden anonymisiert in einer SQL-Datenbank gespeichert.
 
 Zugriff hat jede Person mit Zugriff auf diese Git Repository. Die Git Repository ist auf "privat" eingestellt, sodass nur eingeladene Personen die Daten einsehen können.
 
