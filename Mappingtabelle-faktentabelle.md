@@ -8,3 +8,6 @@ VALUE | STRING | Code aus SNOMED-CT(careplans)/SNOMED-CT(conditions)/CVX(immuniz
 START | DATE | Das Datum, an dem Pflegeplan/Diagnose/Impfung/Beobachtung initiiert wurde. |  | SQL_Datawarehouse | Mappingtabellen: [careplans](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Mappingtabelle-careplans), [conditions](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/od_conditions), [immunizations](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/od_immunizations), [observations](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Mappingtabelle-observations) | Start, Date |
 STOP | DATE | Gegebenenfalls das Datum, an dem Pflegeplan/Diagnose endet. |  | SQL_Datawarehouse | Mappingtabellen: [careplans](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Mappingtabelle-careplans), [conditions](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/od_conditions) | Stop |
 observation_code | INT | Beobachtung oder Laborcode aus LOINC | FOREIGN KEY | SQL_Datawarehouse | [Mappingtabelle observations](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Mappingtabelle-observations) | observation_code |
+
+
+![Sternschema](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/Dokumentation/Entwurf_Sternschema(1).pdf)
