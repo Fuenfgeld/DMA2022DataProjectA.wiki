@@ -1,6 +1,6 @@
 Spaltenname | Datentyp | Beschreibung | Quelldatenbank | Quelltabelle | Quellspalte |
 -- | -- | -- |-- | -- | -- |
-immunization_code | INTEGER PRIMARY KEY AUTOINCREMENT | Impfdatum | SourceDB | od_immunizations |  |
+immunization_code | INTEGER PRIMARY KEY AUTOINCREMENT | Primärschlüssel für Impfungen | - | - | - |
 DATE | DATE | Impfdatum | SourceDB | od_immunizations | Date |
 PATIENT | STRING | Fremdschlüssel zum Patienten. | SourceDB | od_immunizations | Patient |
 ENCOUNTER | STRING | Fremdschlüssel zum Encounter, in dem die Impfung verabreicht wurde. | SourceDB | od_immunizations | Encounter |
