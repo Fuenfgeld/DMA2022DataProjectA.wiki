@@ -50,6 +50,7 @@ Eine Dokumentation der Forschungsdaten findet sich [hier](https://github.com/Fue
 
 Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente und Formate und Metadaten:
 * Auflistung aller generierten relevanten [(Roh-) Datensätze](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Quelldaten) 
+* Auflistung der erstellten [Datensätze](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/ETL-Prozess) für das [Sternschema](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/Dokumentation/Entwurf_Sternschema.pdf). 
 * Auflistung aller relevanten [Programme](https://github.com/Fuenfgeld/DMA2022DataProjectA/tree/main/Code), [log-files](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/Logs/log.txt)
 * Auflistung der Ergebnisdateien: [komplette Analyse](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/Code/analyse.ipynb), nur die [Plots](https://github.com/Fuenfgeld/DMA2022DataProjectA/tree/main/Dokumentation/Bilder_analyse)
 
