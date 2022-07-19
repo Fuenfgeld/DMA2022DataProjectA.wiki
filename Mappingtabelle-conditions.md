@@ -7,5 +7,5 @@ PATIENT | STRING | Fremdschlüssel zum Patienten. | SourceDB | od_conditions | P
 ENCOUNTER | STRING | Fremdschlüssel zum Encounter, bei dem die Krankheit diagnostiziert wurde. | SourceDB | od_conditions | Encounter_id |
 CODE | STRING | Diagnose code aus SNOMED-CT | SourceDB | od_conditions | Code |
 DESCRIPTION | STRING | Beschreibung der Erkrankung. | SourceDB | od_conditions | Description |
-PATIENT | STRING FOREIGN KEY |  | SourceDB | patients | Id |
-Encounter | STRING FOREIGN KEY |  | SourceDB | encounters | Id |
+PATIENT | STRING FOREIGN KEY | Fremdschlüssel zum Patienten. | SourceDB | patients | Id |
+Encounter | STRING FOREIGN KEY | Fremdschlüssel zum Encounter | SourceDB | encounters | Id |
