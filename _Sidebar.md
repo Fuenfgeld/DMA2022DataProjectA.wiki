@@ -16,7 +16,6 @@
          * [Mappingtabelle careplans](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Mappingtabelle-careplans)
          * [Mappingtabelle conditions](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Mappingtabelle-conditions)
          * [Mappingtabelle immunizations](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Mappingtabelle-immunizations)
-         * [Mappingtabelle medications](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Mappingtabelle-medications)
          * [Mappingtabelle observations](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Mappingtabelle-observations)
          * [Mappingtabelle patients](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Mappingtabelle-patients)
          * [Mappingtabelle faktentabelle](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Mappingtabelle-faktentabelle)
