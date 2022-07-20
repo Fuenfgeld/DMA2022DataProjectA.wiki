@@ -34,6 +34,8 @@ Für das Sternschema wurden folgende Mappingtabellen erstellt und angepasst:
 * [Mappingtabelle faktentabelle](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Mappingtabelle-faktentabelle)
 
 
+Die Verarbeitung der Rohdaten bis hin zur Erstellung der Mappingtabellen und des Sternschemas mit den ausgewählten Daten kann in diesem [Jupiter Notebook](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/Code/create_data_warehouse.ipynb) nachvollzogen werden.
+
 # Datenmodell nach ETL-Prozess
 In der folgenden Graphik sind die Transformierten Mappingtabellen mit ihren Attributen ersichtlich. Unterstriche Attribute stellen Primärschlüssel dar.
 
