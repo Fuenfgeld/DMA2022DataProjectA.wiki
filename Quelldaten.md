@@ -23,8 +23,10 @@ Grundlage für das COVDAF Projekt sind die in der Kohortenstudie von Massachuset
 
 Die oben aufgeführten Tabellen existieren für die [hier](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Beschreibung-der-zu-erhebenden-Forschungsdaten) beschriebenen Diagnosen jeweils genau einmal als *.csv Dateien. 
 
+
 # Unstimmigkeiten innerhalb der Tabellen
 Einige dieser Tabellen existieren enthalten innerhalb bestimmter Krankheitsordner jedoch keine Daten. 
+
 Die Datei `careplans.csv` enthält für die folgenden Erkrankungen keine Daten:
 * [Mammakarzinom](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Beschreibung-der-zu-erhebenden-Forschungsdaten)
 * [Lungenkarzinom](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Beschreibung-der-zu-erhebenden-Forschungsdaten)
