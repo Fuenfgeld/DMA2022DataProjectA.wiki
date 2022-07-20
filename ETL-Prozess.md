@@ -12,7 +12,8 @@ Für das Projekt COFDAF wurden diese Schritte wie folgt durchgeführt:
 
 
 # Dokumentation der Schritte
-
+## Identifikation der benötigten Forschungsdaten
+Für die Beantwortung unserer [Forschungsfrage](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Forschungsfrage) betrachten wir aus den gesamten [Quelldaten](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Beschreibung-der-zu-erhebenden-Forschungsdaten) lediglich den Diagnoseordner `Covid-19` und die [hier](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Quelldaten) beschriebenen ausgewählten Tabellen.
 
 
 # Datenmodell nach ETL-Prozess
