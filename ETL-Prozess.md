@@ -35,3 +35,7 @@ Für das Sternschema wurden folgende Mappingtabellen erstellt und angepasst:
 
 
 # Datenmodell nach ETL-Prozess
+In der folgenden Graphik sind die Transformierten Mappingtabellen mit ihren Attributen ersichtlich. Unterstriche Attribute stellen Primärschlüssel dar.
+
+
+![Sternschema](https://raw.githubusercontent.com/Fuenfgeld/DMA2022DataProjectA/main/Dokumentation/Entwurf_Sternschema.png)
