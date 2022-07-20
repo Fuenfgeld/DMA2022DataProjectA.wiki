@@ -17,7 +17,7 @@ Für die Beantwortung unserer [Forschungsfrage](https://github.com/Fuenfgeld/DMA
 
 ## Sicherheitskritische Informationen und Maßnahmen
 Die erfassten Sicherheitsrisiken sowie die nötigen Maßnahmen finden sich wie oben beschrieben in der [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Datenschutzfolgeabsch%C3%A4tzung). 
-Für die Verschleierung der Daten [Maßnahmen: M1](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Datenschutzfolgeabsch%C3%A4tzung) wird aus den Werten mit denen es möglich ist eine Person zu identifizieren ein [Hash](https://de.wikipedia.org/wiki/Hashfunktion) gebildet. 
+Für die Verschleierung der Daten ([Datenschutzfolgeabschätzung-Maßnahmen: M1](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Datenschutzfolgeabsch%C3%A4tzung)) wird aus den Werten mit denen es möglich ist eine Person zu identifizieren ein [Hash](https://de.wikipedia.org/wiki/Hashfunktion) gebildet. 
 
 
 # Datenmodell nach ETL-Prozess
