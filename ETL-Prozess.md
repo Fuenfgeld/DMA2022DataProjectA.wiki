@@ -19,5 +19,19 @@ Für die Beantwortung unserer [Forschungsfrage](https://github.com/Fuenfgeld/DMA
 Die erfassten Sicherheitsrisiken sowie die nötigen Maßnahmen finden sich wie oben beschrieben in der [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Datenschutzfolgeabsch%C3%A4tzung). 
 Für die Verschleierung der Daten ([Datenschutzfolgeabschätzung-Maßnahmen: M1](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Datenschutzfolgeabsch%C3%A4tzung)) wird aus den Werten mit denen es möglich ist eine Person zu identifizieren ein [Hash](https://de.wikipedia.org/wiki/Hashfunktion) gebildet. 
 
+## Auswahl eines geeigneten Datenschemas
+Es gibt unterschiedliche Datenmodelle welche sich speziell für den Anwendungsfall der Analyse eignen. Diese liegen oftmals opimiert sowie auf Basis von OLAP-Verarbeitung in einem Datawarehouse vor. Die bekanntesten Datenmodelle sind das Sternschema und das Schneeflockenschema. Das Sternschema zeichnet sich dadurch aus, dass die Tabellen Sternförmig vorliegen mit einer zentralen Faktentabelle. Diese Faktentabelle enthält in der Regel lediglich Referenzen (FOREIGN KEY's) auf die umliegenden Tabellen.
+
+Für die weitere Verarbeitung der Daten für das COVDAF-Projekt haben wir uns aufgrund der zuvor gefilterten überschaubaren Datenlage für eine Anordnung und Verarbeitung unserer Daten in ein Sternschema entschieden. 
+
+
+Für das Sternschema wurden folgende Mappingtabellen erstellt und angepasst:
+* [Mappingtabelle careplans](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Mappingtabelle-careplans)
+* [Mappingtabelle conditions](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Mappingtabelle-conditions)
+* [Mappingtabelle immunizations](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Mappingtabelle-immunizations)
+* [Mappingtabelle observations](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Mappingtabelle-observations)
+* [Mappingtabelle patients](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Mappingtabelle-patients)
+* [Mappingtabelle faktentabelle](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Mappingtabelle-faktentabelle)
+
 
 # Datenmodell nach ETL-Prozess
