@@ -3,7 +3,10 @@
 2. Die Sicherheit wird hierbei durch Github gewährleistet.
 
 ## Entwicklung
-1. Die Entwicklung der Software geschieht gemeinsam über Github
+Die Entwicklung der Software geschieht gemeinsam über Github
+
+## Hardware
+Es wurde ein Rechner mit 16Gb RAM und einem Intel Core i5-8600k (sechs Kerne) verwendet. Weitere Spezifikationen, wie beispielweise die Grafikkarte sind nicht von belang, da sie nicht für die Berechnung verwendet wurden.
 
 ## Ausführen des Codes
 Der Code wird lokal in einem Jupyter Notebook ausgeführt, jeder mit Zugriff auf die Repo kann den Code ausführen, nachdem die Github Repo geclonet wurde.
