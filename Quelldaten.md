@@ -24,11 +24,26 @@ Grundlage für das COVDAF Projekt sind die in der Kohortenstudie von Massachuset
 Die oben aufgeführten Tabellen existieren für die [hier](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Beschreibung-der-zu-erhebenden-Forschungsdaten) beschriebenen Diagnosen jeweils genau einmal als *.csv Dateien. 
 
 # Unstimmigkeiten innerhalb der Tabellen
-Einige dieser Tabellen existieren enthalten innerhalb bestimmter Krankheitsordner jedoch keine Daten:
+Einige dieser Tabellen existieren enthalten innerhalb bestimmter Krankheitsordner jedoch keine Daten. 
+Die Datei `careplans.csv` enthält für die folgenden Erkrankungen keine Daten:
+* [Mammakarzinom](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Beschreibung-der-zu-erhebenden-Forschungsdaten)
+* [Lungenkarzinom](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Beschreibung-der-zu-erhebenden-Forschungsdaten)
+* [Metabolisches Syndrom](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Beschreibung-der-zu-erhebenden-Forschungsdaten)
+
+Die Dateien `disease.csv` und `imaging_studies.csv` enthalten nur für die Diagnose [Allergie](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Beschreibung-der-zu-erhebenden-Forschungsdaten) tatsächlich Daten. 
+
+Die Tabellen `supplies.csv` sind für die folgenden Erkrankungen leer:
+* [Asthma](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Beschreibung-der-zu-erhebenden-Forschungsdaten)
+* [Mammakarzinom](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Beschreibung-der-zu-erhebenden-Forschungsdaten)
+* [Kolonkarzinom](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Beschreibung-der-zu-erhebenden-Forschungsdaten)
+* [Dermatitis](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Beschreibung-der-zu-erhebenden-Forschungsdaten)
+* [Lungenkarzinom](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Beschreibung-der-zu-erhebenden-Forschungsdaten)
+* [Metabolisches Syndrom](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Beschreibung-der-zu-erhebenden-Forschungsdaten)
 
 
 # Auswahl geeigneter Tabellen zur Beantwortung der Forschungsfrage
 Für die Beantwortung unserer [Forschungsfrage](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Forschungsfrage) benötigen wir lediglich die Tabellen [`careplans.csv`](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/od_careplans), [`conditions.csv`](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/od_conditions), [`immunizations.csv`](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/od_immunizations), [`medications.csv`](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/od_medications), [`observations.csv`](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/od_observations), [`patients.csv`](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/od_patients). 
+Die ausgewählten CSV-Dateien werden für die Analyse und Manipulation der Daten mit Hilfe eines [Jupiter-Notebooks](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/Code/create_data_warehouse.ipynb) Importiert. 
 
 # Aufbau der ausgewählten Quelldaten
 Nachfolgend ist die jeweilige Tabellenstruktur für die ausgewählten Tabellen aufgeführt. Diese geben eine Übersicht über die enthaltenen Spaltennamen, deren Inhalt, in welchem Format die Inhalte vorliegen und zusätzlich noch mögliche Referenzen sofern domänenspezifische Standards verwendet wurden. 
