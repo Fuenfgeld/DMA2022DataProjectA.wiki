@@ -21,6 +21,6 @@ Eine Detailierte Übersicht und Beschreibung der enthaltenen Tabellen sowie dere
 
 
 ### C. Verarbeitungsschritte der Rohdaten und Datenanalyse
-Transkription, Bereinigung, Anonymisierung
+Die ETL-Transformationsschritte Transkription, Bereinigung und Anonymisierung werden gesondert auf der Unterseite [ETL Prozess](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/ETL-Prozess) aufgeführt. 
 
-Die statistische Analyse erfolgt mit Python und SQL. 
+Die statistische Analyse erfolgt mit Python und SQLite. Die Ergebnisse dieser Analyse sowie die durchgeführten Methodiken können [hier](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Analyse) eingesehen werden.
