@@ -70,6 +70,15 @@ Lizenztyp: [Lizenz](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/L
 ### B.	Langzeitarchivierung
 Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden die Forschungsdaten für mind. 10 Jahre archiviert. Zur Archivierung wird Github genutzt.
 Die zu erwartende Gesamtgröße beträgt maximal 0,5 GB.
+Folgende Dateien müssen archiviert werden:
+
+* [Rohdaten](https://github.com/Fuenfgeld/DMA2022DataProjectA/tree/main/Daten)
+* [Datei](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/Code/create_data_warehouse.ipynb) zum Erstellen der Datenbank
+* [Test](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/Testing/unittests.py), um zu überprüfen, ob die Daten vollständig in die Datenbank geladen wurden.
+* Die [Log-Datei](https://github.com/Fuenfgeld/DMA2022DataProjectA/tree/main/Logs), um Zugriffe nachvollziehen zu können
+* [Datei](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/Code/analyse.ipynb) zum Durchführen der Analyse 
+
+
 
 ### 3.5 Datenschutzfolgeabschätzung
 
