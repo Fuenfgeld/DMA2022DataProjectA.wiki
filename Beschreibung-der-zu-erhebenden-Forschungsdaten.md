@@ -16,8 +16,8 @@ Erkrankung | Beschreibung|  |
 [Lungenkarzinom](https://www.pschyrembel.de/Lungenkarzinom/K0461/doc/) | Karzinom der [Lunge](https://www.pschyrembel.de/Lunge/K0DBX), ü­ber­wie­gend aus­gehend von bronchialen ([broncho­genes Karzinom](https://www.pschyrembel.de/Lungenkarzinom/K0461)), seltener von Alveola­repitheli­en ([Adenokarzinom](https://www.pschyrembel.de/Adenokarzinom/K01N6)). Betroffen sind zu 90 % star­ke Raucher. Erst­symptome sind Husten, Hä­mo­pty­sen und Lei­stungs­knick. Behandelt wird je nach Tumor­stadium und -zell­typ mit ei­ner Kombi­nati­on aus Resekti­on und Chemo­therapie. Die Pro­gnose ist schlecht. |  | 
 [Metabolisches Syndrom](https://www.pschyrembel.de/Metabolisches%20Syndrom/K0M36/doc/) | Kombi­nati­on von ab­domina­ler [Adiposi­tas](https://www.pschyrembel.de/Adipositas/T00G5), Glukose­toleranz­störung oder [Diabetes mel­li­tus](https://www.pschyrembel.de/Diabetes%20mellitus/K05U4) Typ 2, Fett­stoff­wech­selstörung und [ar­terieller Hypertonie](https://www.pschyrembel.de/Arterielle%20Hypertonie/K0ACE). Das Metaboli­sche Syn­drom gilt als besonders hoher Risiko­faktor für [Ar­terio­sklerose](https://www.pschyrembel.de/Atherosklerose/K02X0). |  | 
 
-
-Eine Detailierte Übersicht und Beschreibung der enthaltenen Tabellen sowie deren Strukturen findet sich auf der Seite [Quelldaten](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Quelldaten) wieder.
+In diesen Erkrankungs-Ordnern sind unter anderem Tabellen über Labormessungen, Pflegeplanung und Patientendaten sowie viele weitere Tabellen enthalten.
+Eine Detailierte Übersicht und Beschreibung der enthaltenen Tabellen sowie deren struktureller Aufbau kann auf der Seite [Quelldaten](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Quelldaten) eingesehen werden.
 
 
 ### C. Verarbeitungsschritte der Rohdaten und Datenanalyse
