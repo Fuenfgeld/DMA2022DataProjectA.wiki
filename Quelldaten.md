@@ -51,7 +51,6 @@ Die ausgewählten CSV-Dateien werden für die Analyse und Manipulation der Daten
 Nachfolgend ist die jeweilige Tabellenstruktur für die ausgewählten Tabellen aufgeführt. Diese geben eine Übersicht über die enthaltenen Spaltennamen, deren Inhalt, in welchem Format die Inhalte vorliegen und zusätzlich noch mögliche Referenzen sofern domänenspezifische Standards verwendet wurden. 
 
 
-
 | Datei | Tabellenstruktur (_od = original data_) | 
 | --- | --- |
 | `careplans.csv` | [od_careplans](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/od_careplans) |
@@ -60,3 +59,6 @@ Nachfolgend ist die jeweilige Tabellenstruktur für die ausgewählten Tabellen a
 | `medications.csv` | [od_medications](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/od_medications) |
 | `observations.csv` | [od_observations](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/od_observations) |
 | `patients.csv` | [od_patients](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/od_patients) |
+
+
+Eine Englische Version und Gesamtübersicht über die ausgewählten Tabellenstrukturen kann [hier](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/Dokumentation/Collected%20Data%20Overview.csv) aufgerufen werden.
