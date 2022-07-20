@@ -17,10 +17,7 @@ Erkrankung | Beschreibung|  |
 [Metabolisches Syndrom](https://www.pschyrembel.de/Metabolisches%20Syndrom/K0M36/doc/) | Kombi­nati­on von ab­domina­ler [Adiposi­tas](https://www.pschyrembel.de/Adipositas/T00G5), Glukose­toleranz­störung oder [Diabetes mel­li­tus](https://www.pschyrembel.de/Diabetes%20mellitus/K05U4) Typ 2, Fett­stoff­wech­selstörung und [ar­terieller Hypertonie](https://www.pschyrembel.de/Arterielle%20Hypertonie/K0ACE). Das Metaboli­sche Syn­drom gilt als besonders hoher Risiko­faktor für [Ar­terio­sklerose](https://www.pschyrembel.de/Atherosklerose/K02X0). |  | 
 
 
-
-[Englische Version](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/Dokumentation/Collected%20Data%20Overview.csv)
-
-Die Forschungsdaten werden von Synthea generiert
+Eine Detailierte Übersicht und Beschreibung der enthaltenen Tabellen sowie deren Strukturen findet sich auf der Seite [Quelldaten](https://github.com/Fuenfgeld/DMA2022DataProjectA/wiki/Quelldaten) wieder.
 
 
 ### C. Verarbeitungsschritte der Rohdaten und Datenanalyse
