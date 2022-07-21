@@ -33,4 +33,4 @@
 | `Dokumentation/Bilder_analyse` | [`weitere_beschwerden.png`](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/Dokumentation/Bilder_analyse/weitere_beschwerden.png) |  |  |  |  |
 | `Logs/` | [`log.txt`](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/Logs/log.txt) | Textfile |  |  |  |
 | `Testing/` | [`daten_qualitaet.ipnyb`](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/Testing/daten_qualitaet.ipynb) | SQlite3, Python | Jupiter Notebook |  |  |
-| `Testing/` | [`unittests.py`](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/Testing/unittests.py | Python |  |  |  |
+| `Testing/` | [`unittests.py`](https://github.com/Fuenfgeld/DMA2022DataProjectA/blob/main/Testing/unittests.py) | Python |  |  |  |
