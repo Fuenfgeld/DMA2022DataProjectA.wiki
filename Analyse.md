@@ -13,7 +13,7 @@ Das bedeutet, dass der Anteil an nicht gegen Influenza geimpften Personen, die a
 
 Aufgrund der Datenlage können wir diese Thesen jedoch nicht überprüfen.
 
-## Hat die Ethnie einen Einfluss auf die Anzahl an COVID-10 Toten?
+## Hat die Ethnie einen Einfluss auf die Anzahl an COVID-19 Toten?
 
 Betrachtet man die verschiedenen Ethnien, so lässt sich feststellen, dass die Bevölkerungsgruppe "Black, nonhispanic" prozentual gesehen stärker betroffen war als andere Gruppen. Die folgenden beiden Grafiken stellen einmal in der erstne Grafik die Verteilung der Ethnien bei allen Patienten und in der zweiten Grafik die Verteilung der Ethnien bei den gestorbenen Patienten dar. 
 
@@ -22,7 +22,7 @@ Betrachtet man die verschiedenen Ethnien, so lässt sich feststellen, dass die B
  
 ![Balkendiagramm Ethnien aller Patienten](https://raw.githubusercontent.com/Fuenfgeld/DMA2022DataProjectA/main/Dokumentation/Bilder_analyse/verteilung_ethnien_gestorben.png)
 
-Besonders auffällig ist, dass die Bevölkerungsgruppe ("asian, hispanic") im Balkendiagramm der Verteilung der Ethnien unter den gestorbenen nicht vertreten ist. Auch hier lassen sich mehrere Thesen aufstellen, die mit den Daten jedoch nicht überprüfbar sind.
+Besonders auffällig ist, dass die Bevölkerungsgruppe ("asian, nonhispanic") im Balkendiagramm der Verteilung der Ethnien unter den gestorbenen nicht vertreten ist. Auch hier lassen sich mehrere Thesen aufstellen, die mit den Daten jedoch nicht überprüfbar sind.
 
 1. Menschen aus verschiedenen Bevölkerungsgruppen haben im Schnitt unterschiedlich starke Immunsysteme.
 2. Verschiedene Bevölkerungsgruppen haben im Schnitt eine unterschiedliche wirtschaftliche Situation. Da es sich um Amerikanische Patientendaten handelt, spielt das Budget eine Rolle bei der Gesundheitsversorgung.
