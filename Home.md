@@ -3,21 +3,6 @@ Dies ist das Wiki der DMA2022DataProjectA Gruppe
 ## Organisatorisches 
 Wöchentliche Termine Mittwochs 16 Uhr über unseren Discordserver.
 
-### Stichpunkte Video
-
-* Forschungsfrage erklären
-* Unser Projektmanagement erläutern
-* Anhand der Forschungsfrage Datenauswahl erklären
-* Auf Datenmanagementplan eingehen (inkl. Datenschutzfolgeabschätzung)
-* Verarbeitung der Daten
-* Auswertung der Daten
-* Ergebnis
-* Kurze Diskussion des Ergebnisses
-
-
-#### STichpunkte neu für Video
-* Forschungsfrage 
-* Pipeline ETL + Übersichtsgraphik
 
 ----
 ## Datenmanagementplan
